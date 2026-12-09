@@ -5,6 +5,7 @@ Audit 2026-10-30 (against README Known limitations and 0.3.0):
 - Hardware checks remain open: native menu latency, local Android shared-layer
   GPU memory, and implicit batching opacity/frame times. Simulator results do
   not close these items.
+  
 - Optical limitations remain open: custom tab-bar
   vibrancy/refraction, shader photo/text fidelity and navigation-bar matching.
 - Photos import now supports early per-item delivery and a stalled Android
